@@ -9,7 +9,7 @@
 - Once the testing is done, create the tag on master branch (Tag Syntax: **v**X.X.X).
 - The workflow run on the tag will push the release to play store.
 - Publish the release on [Play Store Console](https://play.google.com/apps/publish/)
-- Download the artifact zip from workflow(which was run on the tag). Extract it & upload `mapping.txt` file to `Google Play Console > Android vitals > Deobfuscation files`
+- Download the artifact zip from workflow(which was run on the tag). Extract it & upload `mapping.txt` file to `Google Play Console > App bundle explorer > Downloads > Assets > ReTrace mapping file`
 - Read and verify the [published privacy policy](https://sites.google.com/view/audio-recorder-privacy-policy), if required, make relevant changes to it.
 - Bump the app version to next one and commit with message `Prepare for next development iteration`
 - Done.
