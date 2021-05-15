@@ -3,7 +3,7 @@
 - Before proceeding, make sure that the contents in [extras](extras) directory are updated and reflects current state of the app.
 - Validate all the work-flows with mobile and tablets on different orientations.
 - Make sure that you have the correct **versionCode** and **versionName** specified in the `build.gradle` file.
-- Don't forget to add the changelog in release notes from `audio-recorder\app\src\main\play\release-notes\<LANG>\<TRACK>.txt` files. Make sure to remove all the old changlog and add only the one relevant to current release.
+- Don't forget to add the changelog in release notes from `audio-recorder\app\src\main\play\release-notes\<LANG>\<TRACK>.txt` files. Make sure to remove all the old changlog details from these text files and add only those relevant to the current release.
 - Merge any outstanding develop/feature branches into master branch.
 - Ensure the pipeline is successful, lint issues are resolved.
 - Once the testing is done, create the tag on master branch (Tag Syntax: **v**X.X.X).
